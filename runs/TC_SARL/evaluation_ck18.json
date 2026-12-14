@@ -1,0 +1,7 @@
+{
+ "Nu_ref": 1.6815668752001234,
+ "Nu_controlled_last50": 1.6597726570583065,
+ "Nu_released_last50": null,
+ "reduction_controlled_pct": 1.2960660954517866,
+ "checkpoint": "agent-18"
+}

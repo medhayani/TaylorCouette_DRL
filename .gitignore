@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Journaux d'execution
+*.out
+
+# Points de sauvegarde Tensorforce : seuls ceux des politiques etudiees sont suivis (taille).
+runs/*/agent/agent-*
+!runs/TC_MARL/agent/agent-7.*
+!runs/TC_MARL/agent/agent-8.*
+!runs/TC_MARL/agent/agent-32.*
+!runs/TC_MARL/agent/agent-50.*
+!runs/TC_SARL/agent/agent-21.*
+!runs/TC_SARL/agent/agent-25.*

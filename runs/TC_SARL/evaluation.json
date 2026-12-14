@@ -1,0 +1,8 @@
+{
+ "Nu_ref": 1.6815668752001234,
+ "Nu_controlled_last50": 1.6844795136931239,
+ "Nu_released_last50": 1.6109321312016232,
+ "reduction_controlled_pct": -0.1732097923642817,
+ "reduction_released_pct": 4.200531363945547,
+ "checkpoint": "dernier"
+}

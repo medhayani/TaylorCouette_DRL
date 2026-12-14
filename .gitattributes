@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.bat text eol=crlf
+*.npz binary
+*.pdf binary
+*.png binary
+runs/*/agent/agent-* binary
+*.csv -text
